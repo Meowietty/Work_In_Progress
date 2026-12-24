@@ -16,7 +16,6 @@ New model with fully reworked kits (1 old and 1 new)
 <img width="3439" height="1439" alt="image" src="https://github.com/user-attachments/assets/d16c00eb-86c3-4bee-94ea-a11451a4747c" />
 <img width="3439" height="1439" alt="image" src="https://github.com/user-attachments/assets/feef116d-709f-4a0e-a2a4-1905cda9485d" />
 <img width="3439" height="1439" alt="image" src="https://github.com/user-attachments/assets/6d757f1d-5d01-41c2-a5e7-25e2770a9cf2" />
-<img width="3439" height="1439" alt="image" src="https://github.com/user-attachments/assets/e7db7d02-b8da-46fa-bbe4-394383d51d26" />
 
 ## New models for Swampfox Justice & Burris FastFire 4
 <img width="1961" height="1117" alt="image" src="https://github.com/user-attachments/assets/a394ff31-8e4d-4076-ac71-77af02fc0566" />
