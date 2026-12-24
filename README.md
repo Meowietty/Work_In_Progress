@@ -100,7 +100,6 @@ New model with fully reworked kits (1 old and 1 new)
 <img width="2947" height="1206" alt="image" src="https://github.com/user-attachments/assets/ff94d91f-48f0-464c-bdfe-65e720782e30" />
 
 ## NEW USP 45 Tactical with kitted vbersion
-<img width="2947" height="1206" alt="image" src="https://github.com/user-attachments/assets/b6b32f9d-39d3-4184-bf8c-947d87f08c44" />
 <img width="2972" height="1237" alt="image" src="https://github.com/user-attachments/assets/7308a5c5-6468-4318-a0c5-cda97e8071d4" />
 <img width="2972" height="1237" alt="image" src="https://github.com/user-attachments/assets/aa8b8dc4-2a54-4fb7-bcf0-edbbefce6e35" />
 <img width="2972" height="1237" alt="image" src="https://github.com/user-attachments/assets/521adb1d-4987-46a6-aa37-b1cf8b61a18c" />
