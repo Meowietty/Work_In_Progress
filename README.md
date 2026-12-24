@@ -13,7 +13,6 @@ New model with fully reworked kits (1 old and 1 new)
 <img width="3440" height="1440" alt="image" src="https://github.com/user-attachments/assets/86b1b209-9187-4c6f-9509-90244b5a256a" />
 <img width="3439" height="1439" alt="image" src="https://github.com/user-attachments/assets/532f3222-d85f-48ed-bd5a-9f569486cee8" />
 <img width="3439" height="1439" alt="image" src="https://github.com/user-attachments/assets/addb0e29-513b-4e5f-b876-b47e76e9eb79" />
-<img width="3439" height="1439" alt="image" src="https://github.com/user-attachments/assets/4768a4fa-8b5c-4f44-906b-1413d72e9d3e" />
 <img width="3439" height="1439" alt="image" src="https://github.com/user-attachments/assets/d16c00eb-86c3-4bee-94ea-a11451a4747c" />
 <img width="3439" height="1439" alt="image" src="https://github.com/user-attachments/assets/feef116d-709f-4a0e-a2a4-1905cda9485d" />
 <img width="3439" height="1439" alt="image" src="https://github.com/user-attachments/assets/6d757f1d-5d01-41c2-a5e7-25e2770a9cf2" />
